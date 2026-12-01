@@ -28,6 +28,15 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .hero-brand img { display: block; width: 100%; height: auto; }
 
 .headline-dates .cell { border-top: 4px solid var(--accent); }
+.keynote-photo {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 0.85rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+}
 .callout { border-left-color: var(--accent); }
 .day-link { background: #64DDFA; color: #10052F; }
 .submenu { background: #10052F; }
