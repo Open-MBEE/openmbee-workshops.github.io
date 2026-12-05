@@ -100,7 +100,7 @@
 
   .headline-dates {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1px;
     background: var(--line-strong);
     border: 1px solid var(--line-strong);
@@ -231,7 +231,7 @@
     margin: 0;
   }
 
-  .keynotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); }
+  .keynotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); }
   .keynote { background: var(--surface); padding: 1.15rem 1.3rem; }
   .keynote-date { font-family: "ABeeZee", "Helvetica Neue", Arial, sans-serif; color: var(--accent); font-size: 0.8rem; margin: 0 0 0.4rem; }
   .keynote-name { font-size: 1.1rem; margin: 0 0 0.25rem; }
@@ -245,6 +245,10 @@
   footer.close p {
     font-size: 1.15rem;
     max-width: 56ch;
+  }
+
+  @media (max-width: 860px) {
+    .keynotes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
   @media (max-width: 520px) {
@@ -350,12 +354,16 @@
           <p class="registration-link"><a href="https://forms.gle/thK285cZzCgFuwCV6" target="_blank" rel="noopener noreferrer">Register for OpenMBEE at INCOSE IW 2027</a></p>
         </div>
         <div class="cell">
+          <p class="event-date mono">Feb 3</p>
+          <p class="event-title"><a href="caltech-program.html#keynotes-heading">OpenMBEE Opening Reception</a></p>
+          <p class="event-place">Two opening keynotes at JPL&rsquo;s von K&aacute;rm&aacute;n Auditorium</p>
+          <p class="registration-link"><a href="https://forms.gle/hupXadCrkBWYFYsJ6" target="_blank" rel="noopener noreferrer">Register for the reception</a></p>
+        </div>
+        <div class="cell">
           <p class="event-date mono">Feb 4 – 5</p>
           <p class="event-title"><a href="caltech-program.html">OpenMBEE Workshop 2027</a></p>
           <p class="event-place">In person at Caltech, Pasadena</p>
-          <p class="event-place">Opening reception February 3 at JPL</p>
           <p class="registration-link"><a href="https://forms.gle/PBHnLteSZcqWZSSEA" target="_blank" rel="noopener noreferrer">Register to OpenMBEE Workshop at CALTECH</a></p>
-          <p class="registration-link"><a href="https://forms.gle/hupXadCrkBWYFYsJ6" target="_blank" rel="noopener noreferrer">Register for OpenMBEE reception (location JPL Von Karman)</a></p>
         </div>
       </div>
 
@@ -405,10 +413,16 @@
       <div class="keynotes">
         <article class="keynote">
           <img class="keynote-photo" src="OMBEE2027/Photo%20Legrand_Nicholas.jpg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Feb 3 · JPL reception</p><h2 class="keynote-name">Nicholas LeGrand</h2><p class="keynote-role">Opening keynote</p>
+          <p class="keynote-date">Feb 3 · Reception</p><h2 class="keynote-name">Nicholas LeGrand</h2><p class="keynote-role">Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering</p>
         </article>
         <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/Seiedwitz.jpeg" alt="" width="100" height="100" loading="lazy">
+          <img class="keynote-photo" src="OMBEE2027/TerryHill.jpeg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Feb 3 · Reception</p>
+          <h2 class="keynote-name">Terry Hill</h2>
+          <p class="keynote-role">NASA Digital Engineering Program Manager, Headquarters’ Office of the Chief Engineer (OCE)</p>
+        </article>
+        <article class="keynote">
+          <img class="keynote-photo" src="OMBEE2027/Seidewitz.jpeg" alt="" width="100" height="100" loading="lazy">
           <p class="keynote-date">Feb 4 · Caltech</p><h2 class="keynote-name">Ed Seidewitz</h2><p class="keynote-role">SysML v2 open-source implementation</p>
         </article>
         <article class="keynote">

@@ -159,7 +159,7 @@
   .session .what { margin: 0; font-weight: 400; }
   .session .detail { margin: 0.15rem 0 0; font-size: 0.9rem; color: var(--muted); }
 
-  .keynotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); }
+  .keynotes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line-strong); border: 1px solid var(--line-strong); }
   .keynote { background: var(--surface); padding: 1.35rem; }
   .keynote-date { font-family: "ABeeZee", "Helvetica Neue", Arial, sans-serif; color: var(--accent); font-size: 0.82rem; font-weight: 400; margin: 0 0 0.45rem; }
   .keynote-name { font-size: 1.2rem; line-height: 1.15; margin: 0 0 0.4rem; }
@@ -212,10 +212,12 @@
   }
 
   @media (max-width: 860px) {
-    .days, .keynotes { grid-template-columns: 1fr; }
+    .days { grid-template-columns: 1fr; }
+    .keynotes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .day { min-height: 0; }
   }
   @media (max-width: 560px) {
+    .keynotes { grid-template-columns: 1fr; }
     .sheet { padding: 2.25rem 1.25rem 4rem; }
     .focus-list { grid-template-columns: 1fr; }
     .session { grid-template-columns: 1fr; gap: 0.1rem; }
@@ -300,7 +302,7 @@
       <p class="event-name">Leveraging Open Source in Systems Engineering</p>
       <h1 class="title">OpenMBEE Workshop 2027 program</h1>
       <p class="where-when">February 4 – 5, 2027 <span>· In person at Caltech, Pasadena, California</span></p>
-      <p class="opening-evening">Opening reception February 3 at JPL, starting at 6:00 PM PST; keynote at 6:30 PM PST.</p>
+      <p class="opening-evening">The February 3 opening reception starts at 6:00 PM PST at JPL. Opening keynotes begin at 6:30 PM PST.</p>
     </header>
 
     <section class="block" aria-labelledby="registration-heading">
@@ -336,15 +338,21 @@
       <div class="keynotes">
         <article class="keynote">
           <img class="keynote-photo" src="OMBEE2027/Photo%20Legrand_Nicholas.jpg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Wed, Feb 3 · 6:30 PM PST</p><h3 class="keynote-name">Nicholas LeGrand</h3><p class="keynote-role">Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering</p>
+          <p class="keynote-date">Wed, Feb 3 · Reception</p><h3 class="keynote-name">Nicholas LeGrand</h3><p class="keynote-role">Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering</p>
         </article>
         <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/Seiedwitz.jpeg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Thu, Feb 4 · 9:15 AM</p><h3 class="keynote-name">Ed Seidewitz</h3><p class="keynote-role">Model Driven Solutions · OMG SysML v2 co-lead</p>
+          <img class="keynote-photo" src="OMBEE2027/TerryHill.jpeg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Wed, Feb 3 · Reception</p>
+          <h3 class="keynote-name">Terry Hill</h3>
+          <p class="keynote-role">NASA Digital Engineering Program Manager, Headquarters’ Office of the Chief Engineer (OCE)</p>
+        </article>
+        <article class="keynote">
+          <img class="keynote-photo" src="OMBEE2027/Seidewitz.jpeg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Thu, Feb 4</p><h3 class="keynote-name">Ed Seidewitz</h3><p class="keynote-role">Model Driven Solutions · OMG SysML v2 co-lead</p>
         </article>
         <article class="keynote">
           <img class="keynote-photo" src="OMBEE2027/Wade.jpg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Fri, Feb 5 · 9:15 AM</p><h3 class="keynote-name">Adam Wade</h3><p class="keynote-role">Systems Engineering Technical Lead, Los Alamos National Labs</p>
+          <p class="keynote-date">Fri, Feb 5</p><h3 class="keynote-name">Adam Wade</h3><p class="keynote-role">Systems Engineering Technical Lead, Los Alamos National Labs</p>
         </article>
       </div>
     </section>
@@ -363,7 +371,7 @@
             <p class="day-name">Wednesday</p>
             <p class="day-start">Starts 6:00 PM PST</p>
           </div>
-          <p class="day-summary">Welcome reception at JPL’s von Kármán Auditorium, followed by an opening keynote from Nicholas LeGrand.</p>
+          <p class="day-summary">Welcome reception at JPL’s von Kármán Auditorium, followed by keynotes from Nicholas LeGrand and Terry Hill.</p>
           <p class="tba">Additional reception details to be announced.</p>
           <a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/OpenMBEE-Workshop-2027" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
         </article>
