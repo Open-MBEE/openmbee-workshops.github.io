@@ -6,9 +6,6 @@
 <title>OpenMBEE at INCOSE IW 2027</title>
 <meta name="description" content="OpenMBEE sessions at INCOSE IW 2027, January 30 – February 2, 2027 in Torrance, California.">
 <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=ABeeZee&display=swap" rel="stylesheet">
 <style>
   :root {
     box-sizing: border-box;
@@ -259,9 +256,13 @@
   a.day-link:hover { filter: brightness(1.1); transform: translateY(-1px); }
   a.day-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 </style>
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/fonts.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/tokens.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/foundations.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/components.css">
 <link rel="stylesheet" href="brand/brand.css">
 </head>
-<body>
+<body class="openmbee-theme openmbee-dark">
   <header class="site-header" id="top">
     <div class="bar">
       <a class="brand" href="index.html" aria-label="OpenMBEE Workshop 2027 home"><img src="brand/openmbee-logo-horizontal.svg" alt="OpenMBEE" width="140" height="36"></a>
@@ -288,10 +289,10 @@
       </ul>
     </div>
   </header>
-  <main class="sheet">
+  <main class="sheet openmbee-container">
 
     <header class="hero">
-      <div class="hero-brand">
+      <div class="hero-brand openmbee-logo">
         <img src="brand/openmbee-logo-horizontal.svg" alt="OpenMBEE" width="385" height="95">
       </div>
       <p class="event-name">Leveraging Open Source in Systems Engineering</p>
@@ -300,7 +301,7 @@
     </header>
 
     <section class="block" aria-labelledby="registration-heading">
-      <div class="callout">
+      <div class="callout openmbee-panel">
         <h2 id="registration-heading">Register to attend</h2>
         <p>Please use the Google Form below to register for OpenMBEE at INCOSE IW 2027. Check the form for current requirements and confirm any separate INCOSE registration requirements with the organizers.</p>
         <p><a href="https://forms.gle/thK285cZzCgFuwCV6" target="_blank" rel="noopener noreferrer">Register for OpenMBEE at INCOSE IW 2027</a></p>
@@ -317,10 +318,10 @@
       <h2 id="schedule-heading">IW session highlights</h2>
       <p class="prose">The draft program lists OpenMBEE sessions on Saturday and Monday. For the detailed program and latest updates, use the workshop wiki.</p>
 
-      <p><a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full IW agenda on the wiki</a></p>
+      <p><a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full IW agenda on the wiki</a></p>
 
       <div class="days four">
-        <article class="day">
+        <article class="day openmbee-panel">
           <div class="day-head">
             <p class="day-date">Jan 30</p>
             <p class="day-name">Saturday</p>
@@ -328,18 +329,18 @@
           </div>
           <p class="day-summary">Welcome, keynote to be announced, technical sessions, and networking.</p>
           <p class="tba">Opening program, technical sessions, and networking.</p>
-          <a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
+          <a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
         </article>
-        <article class="day">
+        <article class="day openmbee-panel">
           <div class="day-head">
             <p class="day-date">Jan 31</p>
             <p class="day-name">Sunday</p>
           </div>
           <p class="day-summary">No OpenMBEE sessions are currently listed for this day.</p>
           <p class="tba">Check back for program updates.</p>
-          <a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
+          <a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
         </article>
-        <article class="day">
+        <article class="day openmbee-panel">
           <div class="day-head">
             <p class="day-date">Feb 1</p>
             <p class="day-name">Monday</p>
@@ -347,22 +348,22 @@
           </div>
           <p class="day-summary">Welcome, keynote to be announced, technical sessions, and networking.</p>
           <p class="tba">Technical-session details to be announced.</p>
-          <a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
+          <a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
         </article>
-        <article class="day">
+        <article class="day openmbee-panel">
           <div class="day-head">
             <p class="day-date">Feb 2</p>
             <p class="day-name">Tuesday</p>
           </div>
           <p class="day-summary">No OpenMBEE sessions are currently listed for this day.</p>
           <p class="tba">Check back for program updates.</p>
-          <a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
+          <a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the full agenda on the wiki →</a>
         </article>
       </div>
     </section>
 
     <section class="block">
-      <div class="callout">
+      <div class="callout openmbee-panel">
         <h2>Then on to Caltech</h2>
         <p>The OpenMBEE Workshop continues with an opening reception at JPL on February 3, followed by the Caltech workshop on February 4–5. See the <a href="caltech-program.html">Caltech workshop program</a>.</p>
       </div>

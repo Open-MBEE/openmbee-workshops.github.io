@@ -6,9 +6,6 @@
 <title>OpenMBEE Workshop 2027 — Registration and call for participation open</title>
 <meta name="description" content="OpenMBEE Workshops 2027: sessions at INCOSE IW in Torrance, a February 3 reception at JPL, and the February 4–5 in-person workshop at Caltech in Pasadena.">
 <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=ABeeZee&display=swap" rel="stylesheet">
 <style>
   :root {
     box-sizing: border-box;
@@ -305,9 +302,13 @@
   a.day-link:hover { filter: brightness(1.1); transform: translateY(-1px); }
   a.day-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 </style>
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/fonts.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/tokens.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/foundations.css">
+<link rel="stylesheet" href="vendor/openmbee/8685bc6e42887ade320a88830b40ec67aea69567/design-system/components.css">
 <link rel="stylesheet" href="brand/brand.css">
 </head>
-<body>
+<body class="openmbee-theme openmbee-dark">
   <aside class="banner" aria-label="Announcement">
     <p>Registration and <a href="#participate">call for participation</a> open</p>
   </aside>
@@ -337,69 +338,96 @@
       </ul>
     </div>
   </header>
-  <main class="sheet">
+  <main class="sheet openmbee-container">
 
     <header class="hero">
-      <div class="hero-brand">
+      <div class="hero-brand openmbee-logo">
         <img src="brand/openmbee-logo-horizontal.svg" alt="OpenMBEE" width="385" height="95">
       </div>
-      <h1 class="event-name">2027 Workshop Theme: Leveraging Open Source in Systems Engineering</h1>
-            <p class="frame-tag mono"><span class="dot"></span>Join us</p>
+      <h1 class="title">OpenMBEE Workshops 2027</h1>
+      <p class="lede openmbee-lead">Explore open-source systems engineering through talks, demos, collaborative modeling, and hands-on building.</p>
+      <p class="homepage-dates">January 30–February 5, 2027 · Torrance, JPL &amp; Caltech</p>
+      <p class="homepage-audience" id="participate">For systems engineers, tool builders, developers, researchers, and students. You don’t need to present or know SysML v2 to participate.</p>
+      <p class="homepage-theme">Workshop theme: Leveraging Open Source in Systems Engineering</p>
+      <h2 class="registration-heading">Choose your events and register</h2>
 
       <div class="headline-dates">
-        <div class="cell">
+        <div class="cell openmbee-panel">
           <p class="event-date mono">Jan 30 – Feb 2</p>
           <p class="event-title"><a href="iw-workshop.html">INCOSE IW 2027</a></p>
-          <p class="event-place">OpenMBEE sessions planned January 30 &amp; February 1</p>
+          <p class="event-place">Torrance, California. OpenMBEE sessions planned January 30 &amp; February 1.</p>
           <p class="registration-link"><a href="https://forms.gle/thK285cZzCgFuwCV6" target="_blank" rel="noopener noreferrer">Register for OpenMBEE at INCOSE IW 2027</a></p>
         </div>
-        <div class="cell">
+        <div class="cell openmbee-panel">
           <p class="event-date mono">Feb 3</p>
           <p class="event-title"><a href="caltech-program.html#keynotes-heading">OpenMBEE Opening Reception</a></p>
           <p class="event-place">Two opening keynotes at JPL&rsquo;s von K&aacute;rm&aacute;n Auditorium</p>
           <p class="registration-link"><a href="https://forms.gle/hupXadCrkBWYFYsJ6" target="_blank" rel="noopener noreferrer">Register for the reception</a></p>
         </div>
-        <div class="cell">
+        <div class="cell openmbee-panel">
           <p class="event-date mono">Feb 4 – 5</p>
           <p class="event-title"><a href="caltech-program.html">OpenMBEE Workshop 2027</a></p>
-          <p class="event-place">In person at Caltech, Pasadena</p>
+          <p class="event-place">In person at Caltech, Pasadena. Talks, demos, collaborative modeling, and the OpenSysML hackathon.</p>
           <p class="registration-link"><a href="https://forms.gle/PBHnLteSZcqWZSSEA" target="_blank" rel="noopener noreferrer">Register to OpenMBEE Workshop at CALTECH</a></p>
         </div>
       </div>
 
-      <svg class="underline-draw" viewBox="0 0 320 6" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M2,3 L318,3" />
-      </svg>
-      <p class="lede">Open Source Systems Engineering is emerging out of the transformation of SE practice through the use of <em>language</em> — chief among them SysML and Python.</p>
     </header>
 
-    <section class="block" id="participate" aria-labelledby="participation-heading">
-      <h2 id="participation-heading">Who should join?</h2>
-      <p>Systems engineers, tool builders, open-source developers, researchers, and students are all welcome. You don’t need to present — or know SysML v2 — to participate. Bring a problem from your own work or a question you’d like to explore with the OpenMBEE community.</p>
-      <p>Join talks and demos, propose a topic for Open Space, take part in the fishbowl discussion, or start building at the OpenSysML hackathon.</p>
-      <h3>Share your work</h3>
-      <p>Submit a technical presentation or industrial case study involving open-source systems engineering, including tool demonstrations, modeling examples, and lessons from practice. Contributors have the opportunity to be included in the workshop proceedings.</p>
-      <p><a class="day-link" href="https://easychair.org/cfp/openmbee2027">View the call for contributions and submit through EasyChair</a></p>
-      <p>See the call for contribution requirements and current deadlines. Questions? <a class="participation-link" href="mailto:events@openmbee.org">Contact the workshop organizers</a>.</p>
-    </section>
-
     <section class="block" aria-labelledby="registration-guide-heading">
-      <div class="callout">
+      <div class="callout openmbee-panel">
         <h2 id="registration-guide-heading">Planning your registration</h2>
-        <p>Use the links in the event tiles above for the activities you plan to attend. Each opens a separate Google Form; to attend all activities, complete all three forms.</p>
-        <p>The 2027 OpenMBEE Workshop opening reception will be held at JPL's von Kármán Auditorium on Wednesday, February 3rd, 2027, at 6:00 p.m. The reception requires a separate registration and advance visitor clearance. To allow enough time for clearance processing, all attendees must register by January 7, 2027. If you have any questions, please contact <a class="participation-link" href="mailto:events@openmbee.org">events@openmbee.org</a>.</p>
+        <p><strong class="text-emphasis">OpenMBEE activities are free to attend.</strong> This does not include admission to the wider INCOSE International Workshop; check INCOSE’s separate registration requirements.</p>
+        <p>Use the links in the event tiles above for the activities you plan to attend. Each opens a separate Google Form; to attend all activities, <strong class="text-emphasis">complete all three forms</strong>.</p>
+        <p>The 2027 OpenMBEE Workshop opening reception will be held at JPL's von Kármán Auditorium on Wednesday, February 3rd, 2027, at 6:00 p.m. The reception requires a separate registration and advance visitor clearance. To allow enough time for clearance processing, all attendees must <strong class="text-emphasis">register by January 7, 2027</strong>. If you have any questions, please contact <a class="participation-link" href="mailto:events@openmbee.org">events@openmbee.org</a>.</p>
+        <p class="registration-note"><small>Foreign nationals planning to join the JPL tour should register early to allow time for an invitation and visitor clearance. <strong class="text-emphasis">Tentative registration deadline: December 20, 2026</strong> (45 days before the February 3 opening reception). Tour participation is subject to JPL approval.</small></p>
       </div>
     </section>
 
-    <section class="block">
-      <p class="label">Origins</p>
-      <p>OpenMBEE emerged out of this transformation through efforts at ESO, JPL/NASA, and Boeing. The OpenMBEE workshop itself grew out of that work at the INCOSE International Workshop, held alongside the JPL MBSE Symposium.</p>
-    </section>
-
-    <section class="block">
-      <div class="callout">
-        <p class="label">Our mission</p>
-        <p>From inception, the goal of OpenMBEE has been to build a community for Open Source Systems Engineering — a companion to the INCOSE community and to the wider professional community for systems engineering.</p>
+    <section class="block" aria-labelledby="keynotes-heading">
+      <p class="label" id="keynotes-heading">Featured keynotes</p>
+      <div class="keynotes openmbee-grid">
+        <article class="keynote openmbee-panel">
+          <img class="keynote-photo" src="OMBEE2027/Photo%20Legrand_Nicholas.jpg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Feb 3 · Reception</p><h2 class="keynote-name">Nicholas LeGrand</h2><p class="keynote-role">Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering</p>
+        </article>
+        <article class="keynote openmbee-panel">
+          <img class="keynote-photo" src="OMBEE2027/TerryHill.jpeg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Feb 3 · Reception</p>
+          <h2 class="keynote-name">Terry Hill</h2>
+          <p class="keynote-role">NASA Digital Engineering Program Manager, Headquarters’ Office of the Chief Engineer (OCE)</p>
+        </article>
+        <article class="keynote openmbee-panel">
+          <img class="keynote-photo" src="OMBEE2027/Seidewitz.jpeg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Feb 4 · Caltech</p><h2 class="keynote-name">Ed Seidewitz</h2><p class="keynote-role">SysML v2 open-source implementation</p>
+        </article>
+        <article class="keynote openmbee-panel">
+          <img class="keynote-photo" src="OMBEE2027/Wade.jpg" alt="" width="100" height="100" loading="lazy">
+          <p class="keynote-date">Feb 5 · Caltech</p><h2 class="keynote-name">Adam Wade</h2><p class="keynote-role">Systems-thinking leadership</p>
+        </article>
+      </div>
+      <div class="program-summary">
+        <table class="welcome-table">
+          <caption>Workshop welcomes</caption>
+          <thead>
+            <tr><th scope="col">Speaker</th><th scope="col">Welcome</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Deborah Cannon<span class="welcome-affiliation">President, INCOSE LA Chapter</span></th>
+              <td>Welcoming attendees at Caltech<span class="welcome-detail">Thursday, February 4</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Zargham<span class="welcome-affiliation">Representing NumFOCUS</span></th>
+              <td>Welcome on behalf of NumFOCUS</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="program-overview">
+          <h3>What’s on the program</h3>
+          <p>Keynotes, talks, demos, community modeling, and a hackathon. Explore the full agenda on the workshop wiki.</p>
+        </div>
+      <div class="wiki-actions openmbee-actions"><a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the IW agenda on the wiki</a><a class="day-link openmbee-button" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/OpenMBEE-Workshop-2027" target="_blank" rel="noopener noreferrer">View the Caltech agenda on the wiki</a></div>
       </div>
     </section>
 
@@ -408,35 +436,33 @@
       <p>The 2027 workshop centers on SysML v2 as a new capability for enabling Open Source Systems Engineering. Talks, demos, and modeling activities will cover successful open source endeavors built with SysML v2, its origins in open source, what next-generation SE practitioners need to know about open source, and how open source drives the strategic imperative of systems engineering.</p>
     </section>
 
-    <section class="block" aria-labelledby="keynotes-heading">
-      <p class="label" id="keynotes-heading">Featured keynotes</p>
-      <div class="keynotes">
-        <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/Photo%20Legrand_Nicholas.jpg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Feb 3 · Reception</p><h2 class="keynote-name">Nicholas LeGrand</h2><p class="keynote-role">Director for Systems Engineering, Office of the Under Secretary of War for Research and Engineering</p>
-        </article>
-        <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/TerryHill.jpeg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Feb 3 · Reception</p>
-          <h2 class="keynote-name">Terry Hill</h2>
-          <p class="keynote-role">NASA Digital Engineering Program Manager, Headquarters’ Office of the Chief Engineer (OCE)</p>
-        </article>
-        <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/Seidewitz.jpeg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Feb 4 · Caltech</p><h2 class="keynote-name">Ed Seidewitz</h2><p class="keynote-role">SysML v2 open-source implementation</p>
-        </article>
-        <article class="keynote">
-          <img class="keynote-photo" src="OMBEE2027/Wade.jpg" alt="" width="100" height="100" loading="lazy">
-          <p class="keynote-date">Feb 5 · Caltech</p><h2 class="keynote-name">Adam Wade</h2><p class="keynote-role">Systems-thinking leadership</p>
-        </article>
+    <section class="block" aria-labelledby="contributions-heading">
+      <h2 id="contributions-heading">Share your work</h2>
+      <p>Submit a technical presentation or industrial case study involving open-source systems engineering, including tool demonstrations, modeling examples, and lessons from practice. Contributors have the opportunity to be included in the workshop proceedings.</p>
+      <p><a class="day-link openmbee-button" href="https://easychair.org/cfp/openmbee2027" target="_blank" rel="noopener noreferrer">View the call for contributions and submit through EasyChair</a></p>
+      <p>See the call for contribution requirements and current deadlines. Questions? <a class="participation-link" href="mailto:events@openmbee.org">Contact the workshop organizers</a>.</p>
+    </section>
+
+    <section class="block" aria-labelledby="support-heading">
+      <h2 id="support-heading">Keep the open-source spirit growing</h2>
+      <p>Our OpenMBEE activities are free to attend. Sponsorship helps keep them accessible and sustains our open-source spirit of sharing knowledge, tools, and ideas.</p>
+      <p><a class="openmbee-button" href="sponsors.html#sponsor-invitation">Help support the workshop</a></p>
+    </section>
+
+    <section class="block">
+      <p class="label">Origins</p>
+      <p>OpenMBEE emerged out of this transformation through efforts at ESO, JPL/NASA, and Boeing. The OpenMBEE workshop itself grew out of that work at the INCOSE International Workshop, held alongside the JPL MBSE Symposium.</p>
+    </section>
+
+    <section class="block">
+      <div class="callout openmbee-panel">
+        <p class="label">Our mission</p>
+        <p>From inception, the goal of OpenMBEE has been to build a community for Open Source Systems Engineering — a companion to the INCOSE community and to the wider professional community for systems engineering.</p>
       </div>
-      <p>At Caltech, Deborah Cannon, President of the INCOSE LA Chapter, will give a welcome on Thursday, February 4. Zargham will also give a welcome representing NumFOCUS.</p>
-      <p>Keynotes, talks, demos, community modeling, and hackathon activities. The detailed program is maintained on the workshop wiki.</p>
-      <div class="wiki-actions"><a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/INCOSE-IW-2027-OpenMBEE-Workshop" target="_blank" rel="noopener noreferrer">View the IW agenda on the wiki</a><a class="day-link" href="https://github.com/Open-MBEE/openmbee-workshops.github.io/wiki/OpenMBEE-Workshop-2027" target="_blank" rel="noopener noreferrer">View the Caltech agenda on the wiki</a></div>
     </section>
 
     <footer class="close">
-      <p>Can’t attend, or want to stay involved? <a class="participation-link" href="https://www.openmbee.org/participate.html">Join our community</a> for discussions, announcements, and ways to contribute.</p>
+      <p>Can’t attend, or want to stay involved? <a class="participation-link" href="https://www.openmbee.org/participate.html" target="_blank" rel="noopener noreferrer">Join our community</a> for discussions, announcements, and ways to contribute.</p>
       <p>Please plan to join us at <a href="iw-workshop.html" style="color:var(--accent)">INCOSE IW 2027</a> — and afterward for the <a href="caltech-program.html" style="color:var(--accent)">OpenMBEE workshop</a> at Caltech.</p>
     </footer>
   </main>
