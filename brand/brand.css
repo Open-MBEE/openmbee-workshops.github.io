@@ -1,56 +1,225 @@
-/* OpenMBEE brand guidelines: dark blue, light blue, grey and ABeeZee Regular. */
-:root {
+/* Site-specific integration. Shared CSS is pinned and unchanged in vendor/. */
+.openmbee-theme {
   color-scheme: dark;
-  --bg: #10052F;
-  --surface: #10052F;
-  --ink: #FFFFFF;
-  --muted: #D6D6D6;
-  --accent: #64DDFA;
-  --line: rgba(214, 214, 214, 0.12);
-  --line-strong: rgba(214, 214, 214, 0.34);
+  --bg: var(--openmbee-color-surface);
+  --surface: var(--openmbee-color-surface);
+  --ink: var(--openmbee-color-text);
+  --muted: var(--openmbee-color-muted);
+  --accent: var(--openmbee-color-link);
+  --line: var(--openmbee-color-border);
+  --line-strong: var(--openmbee-color-border);
+  font-family: var(--openmbee-font-body);
+  line-height: var(--openmbee-line-height);
+  font-synthesis: none;
+  background-image: none;
 }
-
-body { background-image: none; font-synthesis: none; }
-a { color: var(--accent); text-underline-offset: 0.2em; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-
-/* Keep the primary logo on its dark field with an unobstructed clear zone. */
-.site-header .bar { padding-top: 1.25rem; padding-bottom: 1.25rem; }
-.site-header .brand { display: block; flex: 0 0 auto; padding: 0.75rem; }
-.site-header .brand img { width: 140px; height: auto; }
-.hero-brand {
-  display: block;
-  width: min(100%, 460px);
-  padding: clamp(1.5rem, 6vw, 3rem);
-  margin: 0 0 2rem;
-  background: #10052F;
-}
-.hero-brand img { display: block; width: 100%; height: auto; }
-
-.headline-dates .cell { border-top: 4px solid var(--accent); }
-.keynote-photo {
-  display: block;
-  width: 100px;
-  height: 100px;
-  margin-bottom: 0.85rem;
-  border-radius: 50%;
-  object-fit: cover;
-  object-position: center top;
-}
-.callout { border-left-color: var(--accent); }
-.day-link { background: #64DDFA; color: #10052F; }
-.submenu { background: #10052F; }
-.submenu .note { color: #D6D6D6; }
-.menu .group-btn { font-weight: 400; }
-.label, .frame-tag, .keynote-date, .day-start { font-size: 0.875rem; }
+.openmbee-theme a { color: var(--openmbee-color-link); }
+.openmbee-theme :is(a, button):focus-visible { outline: 3px solid var(--openmbee-color-focus); outline-offset: 4px; }
+.openmbee-theme :is(h1, h2, h3, h4) { font-weight: 400; }
+.openmbee-theme h1.title { font-size: var(--openmbee-font-size-h1); line-height: var(--openmbee-line-height-heading); }
+.openmbee-theme .sheet h2 { font-size: var(--openmbee-font-size-h2); line-height: 1.3; margin-bottom: var(--openmbee-space-5); }
+.openmbee-theme .sheet h3 { font-size: var(--openmbee-font-size-h3); margin: var(--openmbee-space-12) 0 var(--openmbee-space-4); }
+.sheet.openmbee-container { max-width: none; padding: var(--openmbee-space-16) 0; }
+header.hero { max-width: none; margin-bottom: 0; padding-bottom: var(--openmbee-space-16); }
+section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
+.sheet p:not([class]), .prose, .lede { max-width: 66ch; }
+.sheet p { margin-bottom: var(--openmbee-space-5); }
+.sheet p:last-child { margin-bottom: 0; }
+.sheet .label { margin-bottom: var(--openmbee-space-6); }
+.openmbee-theme .mono { font-family: var(--openmbee-font-body); }
+.openmbee-theme .lede { font-size: var(--openmbee-font-size-lead); }
 .event-name, h1.event-name { line-height: 1.35; }
-.registration-link { line-height: 1.5; }
-.opening-evening { margin-top: 1rem; color: var(--muted); }
-.wiki-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.label, .frame-tag, .keynote-date, .day-start { font-size: var(--openmbee-font-size-small); }
 
+/* The site's disclosure navigation and keyboard behavior remain in navigation.js. */
+.site-header { background: var(--openmbee-color-surface); }
+.site-header .bar { padding-block: var(--openmbee-space-5); }
+.site-header .brand { display: block; flex: 0 0 auto; padding: var(--openmbee-space-3); }
+.site-header .brand img { width: 140px; height: auto; }
+.site-header .menu a { color: var(--openmbee-color-text); }
+.site-header .menu a:focus-visible, .site-header .group-btn:focus-visible { outline-offset: -3px; }
+.openmbee-theme .hero-brand { margin: 0 0 var(--openmbee-space-8); background: var(--openmbee-color-surface); }
+.submenu { background: var(--openmbee-color-surface); }
+.submenu .note { color: var(--openmbee-color-muted); }
+.menu .group-btn { font-weight: 400; }
+
+/* Use shared panel geometry; keep only workshop-specific layout here. */
+.openmbee-theme .openmbee-panel {
+  padding: var(--openmbee-space-panel);
+  border: 1px solid var(--openmbee-color-border);
+  border-radius: var(--openmbee-radius-card);
+  background: var(--openmbee-color-surface);
+  color: var(--openmbee-color-text);
+}
+.openmbee-theme .callout { max-width: 76ch; border-left: 4px solid var(--openmbee-color-light); }
+.headline-dates, .keynotes, .sponsors { gap: var(--openmbee-space-6); background: transparent; border: 0; }
+.headline-dates { margin-bottom: var(--openmbee-space-12); }
+.headline-dates .cell { display: flex; flex-direction: column; }
+.headline-dates .event-date { margin-bottom: var(--openmbee-space-3); }
+.headline-dates .event-title { margin-bottom: var(--openmbee-space-3); line-height: 1.4; }
+.headline-dates .event-place { margin-bottom: var(--openmbee-space-6); }
+.headline-dates .registration-link { margin-top: auto; margin-bottom: 0; }
+.registration-link { line-height: var(--openmbee-line-height); }
+.openmbee-theme .keynotes { margin-bottom: var(--openmbee-space-12); }
+.keynote-photo { display: block; width: 100px; height: 100px; margin-bottom: var(--openmbee-space-6); border-radius: 50%; object-fit: cover; object-position: center top; }
+.keynote .keynote-date { margin-bottom: var(--openmbee-space-3); }
+.openmbee-theme .sheet .keynote-name { font-size: var(--openmbee-font-size-h3); margin-bottom: var(--openmbee-space-3); }
+.keynote .keynote-role { max-width: 40ch; margin-bottom: 0; }
+.program-summary { max-width: 66ch; margin-top: var(--openmbee-space-12); }
+.registration-note { margin-top: var(--openmbee-space-4); padding-top: var(--openmbee-space-5); border-top: 1px solid var(--openmbee-color-border); color: var(--openmbee-color-muted); }
+.opening-evening { margin-top: var(--openmbee-space-4); color: var(--openmbee-color-muted); }
+.wiki-actions { margin-top: var(--openmbee-space-8); }
+.openmbee-theme .openmbee-button { min-height: 44px; padding: 12px 20px; background: var(--openmbee-color-action); color: var(--openmbee-color-action-text); border: 1px solid transparent; border-radius: var(--openmbee-radius-control); box-shadow: none; line-height: 1.4; }
+.openmbee-theme .openmbee-button:hover { background: #9be9fb; transform: none; }
+.wiki-actions .openmbee-button { margin-top: 0; }
+.days { gap: var(--openmbee-space-6); margin-top: var(--openmbee-space-8); }
+.openmbee-theme .sheet .day-name { font-size: var(--openmbee-font-size-h3); }
+.openmbee-theme .sponsor { margin: 0; padding: var(--openmbee-space-card); border: 1px solid var(--openmbee-color-border); border-left: 4px solid var(--openmbee-color-light); border-radius: var(--openmbee-radius-card); background: var(--openmbee-color-surface); }
+.openmbee-theme .sponsor-headline { padding: var(--openmbee-space-12); border-color: var(--openmbee-color-link); }
+.openmbee-theme .sheet .sponsor-name { font-size: var(--openmbee-font-size-h3); }
+.openmbee-theme .sheet .sponsor-headline .sponsor-name { font-size: var(--openmbee-font-size-h1); }
+.openmbee-theme .sheet .sponsor-tier { font-size: var(--openmbee-font-size-small); margin-bottom: var(--openmbee-space-4); }
+.sponsor-name a { color: var(--openmbee-color-text); }
+.sponsorship-levels > div { padding: var(--openmbee-space-8) 0; }
+footer.close { margin-top: var(--openmbee-space-16); padding-top: var(--openmbee-space-12); }
 @media (max-width: 860px) {
-  .site-header .bar { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+  .site-header .bar { padding-block: var(--openmbee-space-2); }
   .menu { max-height: calc(100dvh - 90px); }
-  .menu .group-btn { color: #D6D6D6; }
+  .menu .group-btn { color: var(--openmbee-color-muted); }
   .menu .group-btn[aria-expanded="true"] + .submenu { display: block; }
+}
+@media (max-width: 760px) {
+  .sheet.openmbee-container { padding-block: var(--openmbee-space-8); }
+  header.hero { padding-bottom: var(--openmbee-space-12); }
+  section.block { margin-block: var(--openmbee-space-12); }
+  .headline-dates, .keynotes, .sponsors, .days, .days.four { grid-template-columns: minmax(0, 1fr); }
+  .supporting-sponsors { flex-direction: column; gap: var(--openmbee-space-6); }
+  .wiki-actions { flex-direction: column; align-items: flex-start; }
+  .openmbee-button { max-width: 100%; white-space: normal; }
+}
+@media (max-width: 620px) {
+  .openmbee-theme :is(.openmbee-panel, .sponsor) { padding: var(--openmbee-space-5); }
+}
+/* Banner links sit on the cyan announcement surface. */
+.openmbee-theme .banner a { color: inherit; }
+
+/* A compact, semantic welcome table separates speakers from program links. */
+.program-summary { max-width: var(--openmbee-width-reading); }
+.welcome-table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: left; }
+.welcome-table caption { text-align: left; font-size: var(--openmbee-font-size-h3); padding-bottom: var(--openmbee-space-6); }
+.welcome-table th, .welcome-table td { padding: var(--openmbee-space-5) var(--openmbee-space-4); vertical-align: top; font-weight: 400; overflow-wrap: anywhere; }
+.welcome-table thead { color: var(--openmbee-color-muted); background: var(--openmbee-color-surface-alt); font-size: var(--openmbee-font-size-small); }
+.welcome-table tbody tr + tr { border-top: 1px solid var(--openmbee-color-border); }
+.welcome-affiliation, .welcome-detail { display: block; margin-top: var(--openmbee-space-2); color: var(--openmbee-color-muted); font-size: var(--openmbee-font-size-small); }
+.program-overview { margin-top: var(--openmbee-space-8); }
+.openmbee-theme .sheet .program-overview h3 { margin-top: 0; }
+@media (max-width: 480px) {
+  .welcome-table th, .welcome-table td { padding: var(--openmbee-space-4) var(--openmbee-space-2); }
+}
+
+.sponsorship-invitation { padding-top: var(--openmbee-space-16); border-top: 1px solid var(--openmbee-color-border); }
+.openmbee-theme .sponsorship-invitation > .label { color: var(--openmbee-color-link); }
+.sponsorship-invitation .sponsorship-levels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--openmbee-space-8); margin-block: var(--openmbee-space-12) var(--openmbee-space-6); }
+.sponsorship-invitation .sponsorship-levels > div { padding: var(--openmbee-space-6) 0 0; border-top: 1px solid var(--openmbee-color-border); min-width: 0; }
+.sponsorship-levels dt { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--openmbee-space-3); }
+.sponsorship-price { color: var(--openmbee-color-text); font-size: var(--openmbee-font-size-lead); }
+.sponsorship-levels > div:last-child { grid-column: 1 / -1; }
+.sponsor-contact { margin-top: var(--openmbee-space-12); }
+.openmbee-theme .sheet .sponsor-contact h3 { margin-top: 0; font-size: var(--openmbee-font-size-h2); }
+.sponsor-actions { margin-block: var(--openmbee-space-6); gap: var(--openmbee-space-6); }
+@media (max-width: 760px) {
+  .sponsorship-invitation { padding-top: var(--openmbee-space-12); }
+  .sponsorship-invitation .sponsorship-levels { grid-template-columns: minmax(0, 1fr); }
+  .sponsor-actions { flex-direction: column; align-items: flex-start; }
+}
+
+/* Keep the closing sponsorship invitation quiet and spacious. */
+.openmbee-theme .sponsor-contact { padding: clamp(1.5rem, 5vw, 3rem); }
+.sponsor-contact > p { max-width: 48ch; }
+.sponsor-contact .sponsor-actions { flex-direction: column; align-items: flex-start; gap: var(--openmbee-space-6); margin: var(--openmbee-space-8) 0 0; }
+.sponsor-contact .sponsor-actions > a:not(.openmbee-button) { font-size: var(--openmbee-font-size-small); }
+
+/* Sponsor identities: original artwork on contrasting, consistently sized fields. */
+.sponsor-name .sponsor-identity { display: flex; flex-direction: column; align-items: flex-start; gap: var(--openmbee-space-5); }
+.sponsor-logo { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 340px; height: 136px; padding: var(--openmbee-space-5); border-radius: var(--openmbee-radius-control); }
+.sponsor-logo-light { background: #fff; }
+.sponsor-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 96px; object-fit: contain; }
+.sponsor-headline .sponsor-logo { max-width: 440px; height: 156px; padding: var(--openmbee-space-8); }
+.supporting-sponsors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--openmbee-space-8); }
+@media (max-width: 760px) {
+  .supporting-sponsors { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ABeeZee supplies regular weight only; use color and spacing for emphasis. */
+.openmbee-theme .text-emphasis { font-weight: 400; color: var(--openmbee-color-link); }
+.admission-note { padding-left: var(--openmbee-space-5); border-left: 3px solid var(--openmbee-color-light); margin-block: var(--openmbee-space-6) var(--openmbee-space-8); }
+
+/* Homepage opening: relevance first, then the three registration paths. */
+.homepage-dates { color: var(--openmbee-color-link); }
+.homepage-audience { max-width: 66ch; }
+.homepage-theme { max-width: 32ch; color: var(--openmbee-color-link); font-size: clamp(1.5rem, 3.2vw, 2.5rem); line-height: 1.3; }
+.openmbee-theme .sheet .registration-heading { margin-top: var(--openmbee-space-12); font-size: var(--openmbee-font-size-h3); }
+header.hero .headline-dates { margin-bottom: 0; }
+
+.homepage-description { max-width: 66ch; font-size: var(--openmbee-font-size-body); color: var(--openmbee-color-muted); }
+
+.homepage-dates { margin-block: var(--openmbee-space-8); }
+.homepage-date-range { display: block; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.35; color: var(--openmbee-color-link); }
+.homepage-locations { display: block; margin-top: var(--openmbee-space-2); font-size: var(--openmbee-font-size-body); color: var(--openmbee-color-muted); }
+header.hero .homepage-description { margin-top: var(--openmbee-space-8); }
+
+.community-background { display: grid; gap: var(--openmbee-space-8); }
+.openmbee-theme .sheet .community-background h2 { font-size: var(--openmbee-font-size-h3); line-height: 1.4; margin-bottom: var(--openmbee-space-3); color: var(--openmbee-color-link); }
+.community-background p { font-size: var(--openmbee-font-size-body); line-height: var(--openmbee-line-height); }
+
+/* Larger action targets across workshop pages, without changing their labels. */
+.openmbee-theme .openmbee-button {
+  min-height: 56px;
+  padding: var(--openmbee-space-4) var(--openmbee-space-6);
+  font-size: 1.125rem;
+}
+.registration-link a {
+  display: inline-block;
+  min-height: 48px;
+  padding-block: var(--openmbee-space-3);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+.sponsor-contact .sponsor-actions > a:not(.openmbee-button) { font-size: var(--openmbee-font-size-body); padding-block: var(--openmbee-space-2); }
+
+/* Giving levels share the same visual language as the site's other cards. */
+.sponsorship-invitation .sponsorship-levels { gap: var(--openmbee-space-6); }
+.sponsorship-invitation .sponsorship-levels > div {
+  padding: var(--openmbee-space-panel);
+  border: 1px solid var(--openmbee-color-border);
+  border-radius: var(--openmbee-radius-card);
+  background: var(--openmbee-color-surface);
+}
+.sponsorship-invitation .sponsorship-levels > div:first-child {
+  border-color: var(--openmbee-color-link);
+  background: var(--openmbee-color-surface-alt);
+}
+.sponsorship-invitation .sponsorship-levels dt {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--openmbee-space-2);
+  margin-bottom: var(--openmbee-space-6);
+  font-size: var(--openmbee-font-size-lead);
+  line-height: 1.4;
+}
+.sponsorship-invitation .sponsorship-price {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.3;
+}
+.sponsorship-invitation .sponsorship-levels dd { line-height: 1.75; }
+.sponsorship-invitation .sponsorship-levels > div:last-child {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: var(--openmbee-space-8);
+  align-items: center;
+}
+.sponsorship-invitation .sponsorship-levels > div:last-child dt { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .sponsorship-invitation .sponsorship-levels > div { padding: var(--openmbee-space-5); }
+  .sponsorship-invitation .sponsorship-levels > div:last-child { grid-template-columns: minmax(0, 1fr); gap: var(--openmbee-space-6); }
 }

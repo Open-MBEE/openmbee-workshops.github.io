@@ -7,7 +7,7 @@ Static HTML for workshops.openmbee.org, published through this repository's GitH
 - `index.html`: workshop overview, event tiles with registration links, and brief keynote/activity highlights.
 - `iw-workshop.html`: IW overview, registration, brief session highlights, and links to the full IW wiki program.
 - `caltech-program.html`: Caltech and reception registration, keynote/activity highlights, and links to the full workshop wiki program.
-- `sponsors.html`: supporting organizations and their websites.
+- `sponsors.html`: sponsor roles, giving levels, sponsorship contact, and the prospectus in `OMBEE2027/openmbee-2027-sponsorship.pdf`.
 - `brand/brand.css`: shared OpenMBEE brand styling; page layout styles also live in each HTML file.
 - `navigation.js`: shared desktop/mobile menus and keyboard interactions.
 - `brand/` and `OMBEE2027/`: logos and announcement artwork.
@@ -28,3 +28,13 @@ The opening reception is February 3 at JPL; the Caltech workshop is February 4â€
 Run `node --test tests/navigation.test.cjs` and `git diff --check`. Check local links, registration destinations, desktop/mobile navigation, keyboard focus, and page layout before publishing. The navigation tests exercise behavior with a simulated DOM; they do not replace browser or accessibility review.
 
 Keep `CNAME`, `.nojekyll`, and the existing GitHub Pages configuration when publishing.
+
+## Local preview
+
+Run `python3 -m http.server 8000` from the repository root, then open `http://localhost:8000/sponsors.html`. External web links must use `target="_blank"` and `rel="noopener noreferrer"`.
+
+The foreign-national JPL tour note uses a tentative December 20, 2026 deadline, 45 days before the February 3 reception; confirm it with organizers before publishing. This is separate from the general January 7 reception deadline.
+
+## Design system
+
+The four pages use a pinned, local OpenMBEE design system with self-hosted ABeeZee. See [adoption notes](docs/design-system-adoption.md) for the provisional source commit, archive checksum, component mapping, validation limits, and upgrade/rollback steps. Keep site overrides in `brand/brand.css`; do not edit `vendor/` files.
