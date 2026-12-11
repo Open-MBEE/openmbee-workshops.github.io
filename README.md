@@ -2,6 +2,10 @@
 
 Static HTML for workshops.openmbee.org, published through this repository's GitHub Pages setup. No build step or package installation is required.
 
+## Contributing
+
+Follow [CONTRIBUTING.md](CONTRIBUTING.md): feature branch → PR into `develop` → PR from `develop` into `main`. Coordinate overlapping edits and urgent exceptions in the group. Maintainer setup is documented in [branch protection setup](docs/branch-protection.md).
+
 ## Content and editing
 
 - `index.html`: workshop overview, event tiles with registration links, and brief keynote/activity highlights.

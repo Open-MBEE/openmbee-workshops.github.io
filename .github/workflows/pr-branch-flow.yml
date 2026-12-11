@@ -1,0 +1,35 @@
+name: PR branch flow
+
+on:
+  pull_request_target:
+    branches: [main, develop]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions: {}
+
+jobs:
+  branch-flow:
+    name: Require develop for main
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      # Read event metadata only. Never check out or execute PR code here.
+      - name: Validate source branch
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import sys
+
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as event_file:
+              pr = json.load(event_file)["pull_request"]
+
+          if pr["base"]["ref"] == "main":
+              source_repo = (pr["head"].get("repo") or {}).get("full_name")
+              if pr["head"]["ref"] != "develop" or source_repo != os.environ["GITHUB_REPOSITORY"]:
+                  print("::error::PRs into main must come from this repository's develop branch. Retarget feature PRs to develop.")
+                  sys.exit(1)
+
+          print("PR branch flow is valid.")
+          PY
