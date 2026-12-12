@@ -11,6 +11,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md): feature branch → PR into `develop` 
 - `index.html`: workshop overview, event tiles with registration links, and brief keynote/activity highlights.
 - `iw-workshop.html`: IW overview, registration, brief session highlights, and links to the full IW wiki program.
 - `caltech-program.html`: Caltech and reception registration, keynote/activity highlights, and links to the full workshop wiki program.
+- `awards.html`: award categories and the 2027 award announcement at the Caltech workshop.
 - `sponsors.html`: sponsor roles, giving levels, sponsorship contact, and the prospectus in `OMBEE2027/openmbee-2027-sponsorship.pdf`.
 - `brand/brand.css`: shared OpenMBEE brand styling; page layout styles also live in each HTML file.
 - `navigation.js`: shared desktop/mobile menus and keyboard interactions.
@@ -41,4 +42,4 @@ The foreign-national JPL tour note uses a tentative December 20, 2026 deadline, 
 
 ## Design system
 
-The four pages use a pinned, local OpenMBEE design system with self-hosted ABeeZee. See [adoption notes](docs/design-system-adoption.md) for the provisional source commit, archive checksum, component mapping, validation limits, and upgrade/rollback steps. Keep site overrides in `brand/brand.css`; do not edit `vendor/` files.
+The site pages use a pinned, local OpenMBEE design system with self-hosted ABeeZee. See [adoption notes](docs/design-system-adoption.md) for the provisional source commit, archive checksum, component mapping, validation limits, and upgrade/rollback steps. Keep site overrides in `brand/brand.css`; do not edit `vendor/` files.
