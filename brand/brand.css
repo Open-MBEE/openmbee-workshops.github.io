@@ -82,7 +82,7 @@ section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
 .sponsor-name a { color: var(--openmbee-color-text); }
 .sponsorship-levels > div { padding: var(--openmbee-space-8) 0; }
 footer.close { margin-top: var(--openmbee-space-16); padding-top: var(--openmbee-space-12); }
-@media (max-width: 860px) {
+@media (max-width: 1024px) {
   .site-header .bar { padding-block: var(--openmbee-space-2); }
   .menu { max-height: calc(100dvh - 90px); }
   .menu .group-btn { color: var(--openmbee-color-muted); }
