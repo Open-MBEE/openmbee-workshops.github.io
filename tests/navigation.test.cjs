@@ -17,9 +17,9 @@ function setup() {
   header.querySelector = () => toggle;
   header.querySelectorAll = selector => selector === '.group-btn' ? [group] : [link];
   header.contains = target => [toggle, group, link].includes(target);
-  const document = { querySelector: () => header, addEventListener() {} };
+  const document = { events: {}, querySelector: () => header, addEventListener(k, fn) { this.events[k] = fn; } };
   vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../navigation.js'), 'utf8'), { document, window: { location: { pathname: '/' } } });
-  return { header, toggle, group, link };
+  return { header, toggle, group, link, document };
 }
 test('disclosure exposes its controlled submenu and toggles on click', () => {
   const { group } = setup();
@@ -41,4 +41,25 @@ test('Escape closes mobile menu and returns focus to menu toggle', () => {
   header.events.keydown({ key: 'Escape', target: toggle });
   assert.equal(toggle.attrs['aria-expanded'], 'false');
   assert.equal(toggle.focused, true);
+});
+test('focus leaving navigation closes the overlay and disclosures without stealing focus', () => {
+  const { header, toggle, group, document } = setup();
+  toggle.events.click();
+  group.events.click();
+  const outside = { focused: true };
+  document.events.focusin({ target: outside });
+  assert.equal(header.classList.contains('open'), false);
+  assert.equal(toggle.attrs['aria-expanded'], 'false');
+  assert.equal(group.attrs['aria-expanded'], 'false');
+  assert.equal(toggle.focused, undefined);
+  assert.equal(outside.focused, true);
+});
+test('focus within navigation keeps the overlay and disclosure open', () => {
+  const { header, toggle, group, link, document } = setup();
+  toggle.events.click();
+  group.events.click();
+  document.events.focusin({ target: link });
+  assert.equal(header.classList.contains('open'), true);
+  assert.equal(toggle.attrs['aria-expanded'], 'true');
+  assert.equal(group.attrs['aria-expanded'], 'true');
 });

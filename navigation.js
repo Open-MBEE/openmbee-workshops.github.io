@@ -59,6 +59,12 @@
       }
     }
   }));
+  document.addEventListener('focusin', event => {
+    if (header.contains(event.target)) return;
+    closeGroups();
+    header.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
   document.addEventListener('click', event => {
     if (!header.contains(event.target)) closeGroups();
   });
