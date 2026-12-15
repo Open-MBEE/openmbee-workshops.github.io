@@ -27,6 +27,8 @@ Edit HTML directly. Keep only brief keynote/activity highlights on the website; 
 
 Preserve the registration links inside the homepage event tiles and their existing wording. IW and Caltech have separate Google Forms, and the JPL reception requires its own registration for advance visitor checking. Check forms for current availability and requirements. Confirm fees, deadlines, access instructions, and any separate INCOSE registration requirements with the organizers before publishing policy claims. Form settings must be maintained separately.
 
+Keep the registration banners on the homepage, IW page, and Caltech page in sync with the event tiles and registration details. The JPL reception deadlines are December 31, 2026 for foreign nationals and January 15, 2027 for all other attendees. Caltech workshop registration closes January 8, 2027.
+
 The opening reception is February 3 at JPL; the Caltech workshop is February 4–5. Planned OpenMBEE IW sessions are January 30 and February 1, within the wider January 30–February 2 International Workshop. Consult the wiki for changes.
 
 ## Validation
@@ -38,8 +40,6 @@ Keep `CNAME`, `.nojekyll`, and the existing GitHub Pages configuration when publ
 ## Local preview
 
 Run `python3 -m http.server 8000` from the repository root, then open `http://localhost:8000/sponsors.html`. External web links must use `target="_blank"` and `rel="noopener noreferrer"`.
-
-The foreign-national JPL tour note uses a tentative December 20, 2026 deadline, 45 days before the February 3 reception; confirm it with organizers before publishing. This is separate from the general January 7 reception deadline.
 
 ## Design system
 

@@ -256,8 +256,6 @@
   /* OpenMBEE brand: ABeeZee has a single weight, so avoid synthesized bold */
   body, h1, h2, h3, h4, h1.title, .title, .event-title, .headline-dates .event-title, .keynote-name, .day-name, .session .what, .day-link, .lede em { font-weight: 400 !important; }
   .mono, .event-name, h1.event-name, .event-date, .day-start, .keynote-date { font-weight: 400 !important; }
-  .banner a { color: inherit; text-underline-offset: 0.2em; }
-  .banner a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   /* Leave room for the sticky header, including the logo clear zone. */
   #participate, #registration-guide-heading { scroll-margin-top: 7rem; }
   .participation-link { color: var(--accent); text-underline-offset: 0.2em; }
@@ -307,8 +305,11 @@
 <link rel="stylesheet" href="brand/brand.css">
 </head>
 <body class="openmbee-theme openmbee-dark">
-  <aside class="banner" aria-label="Announcement">
-    <p>Registration open</p>
+  <aside class="banner registration-banner" aria-label="Registration deadlines and travel">
+    <p><strong><a href="#registration">Register separately for each event</a></strong></p>
+    <p>JPL reception deadlines <span>Foreign nationals by <time datetime="2026-12-31">Dec 31, 2026</time></span> <span>All others by <time datetime="2027-01-15">Jan 15, 2027</time></span></p>
+    <p>Register for Caltech by <time datetime="2027-01-08">Jan 8, 2027</time>.</p>
+    <p>After INCOSE IW in Torrance, we recommend <a href="travel.html">staying in Pasadena</a> for JPL and Caltech.</p>
   </aside>
   <header class="site-header" id="top">
     <div class="bar">
@@ -347,7 +348,7 @@
       <h1 class="title">OpenMBEE Workshops 2027</h1>
       <p class="homepage-theme">Leveraging Open Source in Systems Engineering</p>
       <p class="homepage-dates"><span class="homepage-date-range">January 30–February 5, 2027</span><span class="homepage-locations">Torrance, JPL &amp; Caltech</span></p>
-      <h2 class="registration-heading">Choose your events and register</h2>
+      <h2 class="registration-heading" id="registration">Three events, three separate registration forms</h2>
 
       <div class="headline-dates">
         <div class="cell openmbee-panel">
@@ -362,7 +363,7 @@
           <p class="event-place">Two opening keynotes at JPL&rsquo;s von K&aacute;rm&aacute;n Auditorium</p>
           <p class="event-place">Doors open at 5 PM, keynotes begin at 6 PM, and the reception ends at 8 PM PST.</p>
           <p class="registration-link"><a href="https://forms.gle/hupXadCrkBWYFYsJ6" target="_blank" rel="noopener noreferrer">Join us at the JPL reception</a></p>
-          <p class="event-place">Limited to 100 participants. Registration closes <time datetime="2027-01-01">January 1, 2027</time>.</p>
+          <p class="event-place">Limited to 100 participants. Foreign nationals must register by <time datetime="2026-12-31">December 31, 2026</time>. All other attendees must register by <time datetime="2027-01-15">January 15, 2027</time>.</p>
         </div>
         <div class="cell openmbee-panel">
           <p class="event-date mono">Feb 4 – 5</p>
@@ -392,8 +393,8 @@
         <h2 id="registration-guide-heading">Planning your registration</h2>
         <p><strong class="text-emphasis">OpenMBEE activities are free to attend.</strong> This does not include admission to the wider INCOSE International Workshop; check INCOSE’s separate registration requirements.</p>
         <p>Use the links in the event tiles above for the activities you plan to attend. Each opens a separate Google Form; to attend all activities, <strong class="text-emphasis">complete all three forms</strong>.</p>
-        <p>The 2027 OpenMBEE Workshop opening reception will be held at JPL's von Kármán Auditorium on Wednesday, February 3rd, 2027. The reception requires a separate registration and advance visitor clearance. To allow enough time for clearance processing, all attendees must <strong class="text-emphasis">register by <time datetime="2027-01-01">January 1, 2027</time></strong>. If you have any questions, please contact <a class="participation-link" href="mailto:events@openmbee.org">events@openmbee.org</a>.</p>
-        <p class="registration-note"><small>Foreign nationals planning to join the reception at JPL should register early to allow time for an invitation and visitor clearance. <strong class="text-emphasis">Tentative registration deadline: December 20, 2026</strong> (45 days before the February 3 opening reception). Reception attendance is subject to JPL approval.</small></p>
+        <p>The 2027 OpenMBEE Workshop opening reception will be held at JPL's von Kármán Auditorium on Wednesday, February 3rd, 2027. The reception requires a separate registration and advance visitor clearance. Foreign nationals must register by <time datetime="2026-12-31">December 31, 2026</time>. All other attendees must register by <time datetime="2027-01-15">January 15, 2027</time>. If you have any questions, please contact <a class="participation-link" href="mailto:events@openmbee.org">events@openmbee.org</a>.</p>
+        <p>Reception attendance is subject to JPL approval. Foreign nationals should register early to allow time for an invitation and visitor clearance.</p>
       </div>
     </section>
 
