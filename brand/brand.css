@@ -223,3 +223,8 @@ header.hero .homepage-description { margin-top: var(--openmbee-space-8); }
   .sponsorship-invitation .sponsorship-levels > div { padding: var(--openmbee-space-5); }
   .sponsorship-invitation .sponsorship-levels > div:last-child { grid-template-columns: minmax(0, 1fr); gap: var(--openmbee-space-6); }
 }
+
+/* Travel recommendations use the shared panel styling. */
+.travel-hotels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--openmbee-space-6); margin-top: var(--openmbee-space-8); }
+.travel-hotels h3 { margin-top: 0; }
+@media (max-width: 760px) { .travel-hotels { grid-template-columns: minmax(0, 1fr); } }
