@@ -104,13 +104,44 @@ footer.close { margin-top: var(--openmbee-space-16); padding-top: var(--openmbee
 .banner p { margin: 0; color: inherit; }
 .openmbee-theme .banner a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
 .openmbee-theme .banner a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.registration-banner { display: grid; gap: 0.4rem; text-wrap: balance; }
-.registration-banner p:first-child { font-size: 1.15em; }
-.registration-banner time { white-space: nowrap; font-weight: bold; }
-.registration-banner span { display: inline-block; border-left: 1px solid; padding-left: 0.65em; margin-left: 0.5em; }
+.registration-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.9375rem;
+}
+.banner-deadlines {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 0.25rem 0.75rem;
+  align-items: center;
+  text-align: left;
+}
+.banner-deadlines p:nth-child(3) { border-left: 1px solid #10052f55; padding-left: 1rem; margin-left: 0.25rem; }
+.banner-deadlines span { display: inline-block; }
+.banner-deadlines span + span { margin-left: 0.5rem; }
+.banner-deadlines time {
+  display: inline-block;
+  min-width: 5rem;
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+  background: #10052F;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+}
+.banner-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
 #registration { scroll-margin-top: 7rem; }
-@media (max-width: 850px) {
-  .registration-banner span { display: block; border: 0; padding: 0; margin: 0; }
+@media (max-width: 870px) {
+  .registration-banner { font-size: 0.875rem; padding-inline: 0.5rem; }
+  .banner-links { column-gap: 0.75rem; }
+  .banner-deadlines { grid-template-columns: auto auto; }
+  .banner-deadlines p:nth-child(3) { border: 0; padding: 0; margin: 0; }
+  .banner-deadlines span { display: block; }
+  .banner-deadlines span + span { margin: 0.25rem 0 0; }
 }
 
 /* A compact, semantic welcome table separates speakers from program links. */
