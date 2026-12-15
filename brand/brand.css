@@ -66,7 +66,6 @@ section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
 .openmbee-theme .sheet .keynote-name { font-size: var(--openmbee-font-size-h3); margin-bottom: var(--openmbee-space-3); }
 .keynote .keynote-role { max-width: 40ch; margin-bottom: 0; }
 .program-summary { max-width: 66ch; margin-top: var(--openmbee-space-12); }
-.registration-note { margin-top: var(--openmbee-space-4); padding-top: var(--openmbee-space-5); border-top: 1px solid var(--openmbee-color-border); color: var(--openmbee-color-muted); }
 .opening-evening { margin-top: var(--openmbee-space-4); color: var(--openmbee-color-muted); }
 .wiki-actions { margin-top: var(--openmbee-space-8); }
 .openmbee-theme .openmbee-button { min-height: 44px; padding: 12px 20px; background: var(--openmbee-color-action); color: var(--openmbee-color-action-text); border: 1px solid transparent; border-radius: var(--openmbee-radius-control); box-shadow: none; line-height: 1.4; }
@@ -103,7 +102,16 @@ footer.close { margin-top: var(--openmbee-space-16); padding-top: var(--openmbee
 /* Banner links sit on the cyan announcement surface. */
 .banner { background: #64DDFA; color: #10052F; text-align: center; padding: 0.85rem 1.25rem; font-size: clamp(1rem, 2.4vw, 1.2rem); line-height: 1.3; }
 .banner p { margin: 0; color: inherit; }
-.openmbee-theme .banner a { color: inherit; }
+.openmbee-theme .banner a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+.openmbee-theme .banner a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.registration-banner { display: grid; gap: 0.4rem; text-wrap: balance; }
+.registration-banner p:first-child { font-size: 1.15em; }
+.registration-banner time { white-space: nowrap; font-weight: bold; }
+.registration-banner span { display: inline-block; border-left: 1px solid; padding-left: 0.65em; margin-left: 0.5em; }
+#registration { scroll-margin-top: 7rem; }
+@media (max-width: 850px) {
+  .registration-banner span { display: block; border: 0; padding: 0; margin: 0; }
+}
 
 /* A compact, semantic welcome table separates speakers from program links. */
 .program-summary { max-width: var(--openmbee-width-reading); }
