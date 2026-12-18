@@ -61,6 +61,15 @@ section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
 .headline-dates .registration-link { margin-top: auto; margin-bottom: 0; }
 .registration-link { line-height: var(--openmbee-line-height); }
 .openmbee-theme .keynotes { margin-bottom: var(--openmbee-space-12); }
+.keynote .keynote-title {
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line-strong);
+  line-height: 1.45;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.iw-speaker .keynote-title { grid-column: 1 / -1; margin: 0; padding: 0; border: 0; }
 .iw-speaker { display: grid; grid-template-columns: 100px 1fr; gap: 1rem; align-items: start; }
 .iw-speaker + .iw-speaker { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line-strong); }
 .iw-speaker .keynote-photo, .iw-speaker .keynote-role { margin: 0; }
