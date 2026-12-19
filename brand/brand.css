@@ -78,6 +78,7 @@ section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
 @media (max-width: 480px) {
   .iw-speaker { grid-template-columns: 1fr; }
 }
+.keynote-photo[src$="TrishNicoli_101223_1.jpg"] { object-position: center 32%; }
 .keynote-photo { display: block; width: 100px; height: 100px; margin-bottom: var(--openmbee-space-6); border-radius: 50%; object-fit: cover; object-position: center top; }
 .keynote .keynote-date { margin-bottom: var(--openmbee-space-3); }
 .openmbee-theme .sheet .keynote-name { font-size: var(--openmbee-font-size-h3); margin-bottom: var(--openmbee-space-3); }
