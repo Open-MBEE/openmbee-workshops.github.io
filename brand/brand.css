@@ -42,6 +42,7 @@ section.block { max-width: none; margin: var(--openmbee-space-16) 0; }
 .submenu { background: var(--openmbee-color-surface); }
 .submenu .note { color: var(--openmbee-color-muted); }
 .menu .group-btn { font-weight: 400; }
+.menu > li:has(.submenu a[aria-current="page"]) > .group-btn { box-shadow: inset 0 -3px 0 var(--openmbee-color-action); }
 
 /* Use shared panel geometry; keep only workshop-specific layout here. */
 .openmbee-theme .openmbee-panel {
