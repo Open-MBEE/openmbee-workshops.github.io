@@ -63,3 +63,26 @@ test('focus within navigation keeps the overlay and disclosure open', () => {
   assert.equal(toggle.attrs['aria-expanded'], 'true');
   assert.equal(group.attrs['aria-expanded'], 'true');
 });
+for (const mobile of [false, true]) {
+  test('new-tab links return focus to the ' + (mobile ? 'mobile toggle' : 'desktop disclosure'), () => {
+    const { toggle, group, link } = setup();
+    if (mobile) toggle.events.click();
+    group.events.click();
+    link.target = '_blank';
+    link.focus();
+    link.events.click({});
+    assert.equal(group.attrs['aria-expanded'], 'false');
+    assert.equal(toggle.attrs['aria-expanded'], 'false');
+    assert.equal((mobile ? toggle : group).focused, true);
+  });
+}
+for (const modifier of ['ctrlKey', 'metaKey', 'shiftKey']) {
+  test(modifier + ' on a same-tab submenu link restores disclosure focus', () => {
+    const { group, link } = setup();
+    group.events.click();
+    link.focus();
+    link.events.click({ [modifier]: true });
+    assert.equal(group.attrs['aria-expanded'], 'false');
+    assert.equal(group.focused, true);
+  });
+}

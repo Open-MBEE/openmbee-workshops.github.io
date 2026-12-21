@@ -45,11 +45,16 @@
       toggle.focus();
     }
   });
-  header.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  header.querySelectorAll('a').forEach(link => link.addEventListener('click', event => {
     closeGroups();
     const mobileOpen = header.classList.contains('open');
     header.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
+    if (link.target === '_blank' || event.ctrlKey || event.metaKey || event.shiftKey) {
+      const trigger = mobileOpen ? toggle : groups.find(button => button.parentElement.contains(link));
+      trigger?.focus();
+      return;
+    }
     // An in-page link can otherwise leave focus in the now-hidden mobile menu.
     if (mobileOpen && link.hash && link.pathname === window.location.pathname) {
       const target = document.getElementById(link.hash.slice(1));
