@@ -45,12 +45,12 @@
       toggle.focus();
     }
   });
-  header.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  header.querySelectorAll('a').forEach(link => link.addEventListener('click', event => {
     closeGroups();
     const mobileOpen = header.classList.contains('open');
     header.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
-    if (link.target === '_blank') {
+    if (link.target === '_blank' || event.ctrlKey || event.metaKey || event.shiftKey) {
       const trigger = mobileOpen ? toggle : groups.find(button => button.parentElement.contains(link));
       trigger?.focus();
       return;
