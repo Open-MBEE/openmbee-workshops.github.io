@@ -50,6 +50,11 @@
     const mobileOpen = header.classList.contains('open');
     header.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
+    if (link.target === '_blank') {
+      const trigger = mobileOpen ? toggle : groups.find(button => button.parentElement.contains(link));
+      trigger?.focus();
+      return;
+    }
     // An in-page link can otherwise leave focus in the now-hidden mobile menu.
     if (mobileOpen && link.hash && link.pathname === window.location.pathname) {
       const target = document.getElementById(link.hash.slice(1));
