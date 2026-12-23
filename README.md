@@ -11,7 +11,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md): feature branch → PR into `develop` 
 - `index.html`: workshop overview, event tiles with registration links, and brief keynote/activity highlights.
 - `iw-workshop.html`: IW overview, registration, brief session highlights, and links to the full IW wiki program.
 - `caltech-program.html`: Caltech and reception registration, keynote/activity highlights, and links to the full workshop wiki program.
-- `travel.html`: Pasadena workshop room block, booking links as they become available, arrival guidance, and venue information.
+- `travel.html`: booking links for both Pasadena workshop hotels, arrival guidance, and venue information.
 - `awards.html`: award categories and the 2027 award announcement at the Caltech workshop.
 - `sponsors.html`: sponsor roles, giving levels, sponsorship contact, and the prospectus in `OMBEE2027/openmbee-2027-sponsorship.pdf`.
 - `brand/brand.css`: shared OpenMBEE brand styling; page layout styles also live in each HTML file.
